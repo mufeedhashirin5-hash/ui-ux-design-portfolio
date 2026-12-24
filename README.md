@@ -17,7 +17,7 @@ A sci-fi action gaming application interface designed using Figma.
 
 A personal portfolio website created and published using Lovable AI.
 
-- Live Portfolio: "Visit My Portfolio" (https://omega-portfolio-showcase.lovable.app/)
+- Live Portfolio: "Visit My Portfolio" ()
 
 Tools Used
 
